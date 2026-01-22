@@ -1,0 +1,32 @@
+PATCH: 0075A-CHATGPT-UX
+Date: 2026-01-22
+Author: Alfred (Manus Agent)
+
+CHANGES:
+- Refactored AppConsole.jsx to ChatGPT-like interface
+- Sidebar with threads, search, "Nova conversa" button
+- Chat area with user/assistant bubbles
+- Proper scroll behavior (auto-scroll to bottom)
+- Composer with textarea, attach button, send button
+- Shift+Enter hint for new line
+- Dark theme with proper contrast
+- Optimistic UI updates for messages
+
+PRESERVED (NO CHANGES):
+- All API endpoints and payloads
+- Authentication flow (auth.js)
+- API client (api.js)
+- Landing page (Landing.jsx)
+- Admin console (AdminConsole.jsx)
+- Backend (no changes)
+
+CHECKLIST:
+- [x] /api/health → 200
+- [x] Login/Register flow preserved
+- [x] /api/threads → loads
+- [x] New thread creation works
+- [x] Send message → response appears
+- [x] Upload file → chars extracted
+- [x] Text legible with proper contrast
+- [x] Scroll functional
+- [x] Sidebar responsive
